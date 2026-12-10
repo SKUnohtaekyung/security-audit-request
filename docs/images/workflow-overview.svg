@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-labelledby="t d">
+  <title id="t">전체 작업 흐름</title>
+  <desc id="d">요청 명세에서 제작 파이프라인을 거쳐 스킬 산출물을 만들고 Claude Code와 Codex에서 실행하는 흐름</desc>
+  <defs>
+    <style>
+      text { font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif; fill: #1f2937; }
+      .h1 { font-size: 22px; font-weight: 700; }
+      .sub { font-size: 14px; fill: #6b7280; }
+      .head { font-size: 17px; font-weight: 700; fill: #ffffff; }
+      .it { font-size: 15px; font-weight: 700; }
+      .mono { font-family: "JetBrains Mono", Consolas, "SFMono-Regular", Menlo, monospace; }
+      .ds { font-size: 13px; fill: #4b5563; }
+      .loop { font-size: 13px; fill: #b45309; font-weight: 600; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrLoop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="438" rx="16" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="40" y="48" class="h1">전체 작업 흐름</text>
+  <text x="40" y="72" class="sub">요청 명세를 바탕으로 스킬을 제작하고, 검증한 결과물을 Claude Code와 Codex에서 사용합니다</text>
+
+  <!-- 컬럼 1: 요청 명세 -->
+  <g>
+    <rect x="40" y="96" width="250" height="262" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+    <path d="M40,108 a12,12 0 0 1 12,-12 h226 a12,12 0 0 1 12,12 v36 h-250 z" fill="#4f46e5"/>
+    <text x="60" y="127" class="head">① 요청 명세</text>
+    <circle cx="62" cy="180" r="4" fill="#4f46e5"/>
+    <text x="74" y="185" class="it mono">original/</text>
+    <text x="74" y="206" class="ds">원문 29개 파일 바이트 보존</text>
+    <circle cx="62" cy="244" r="4" fill="#4f46e5"/>
+    <text x="74" y="249" class="it">00~08 문서</text>
+    <text x="74" y="270" class="ds">제작 계약 v3 · 실행 프롬프트</text>
+    <circle cx="62" cy="308" r="4" fill="#4f46e5"/>
+    <text x="74" y="313" class="it">58개 요구사항</text>
+    <text x="74" y="334" class="ds">7개 모드 · 20개 평가 시나리오</text>
+  </g>
+
+  <!-- 컬럼 2: 제작 파이프라인 -->
+  <g>
+    <rect x="330" y="96" width="250" height="262" rx="12" fill="#f0f9ff" stroke="#bae6fd"/>
+    <path d="M330,108 a12,12 0 0 1 12,-12 h226 a12,12 0 0 1 12,12 v36 h-250 z" fill="#0284c7"/>
+    <text x="350" y="127" class="head">② 제작 파이프라인</text>
+    <circle cx="352" cy="180" r="4" fill="#0284c7"/>
+    <text x="364" y="185" class="it">준비 · 조사</text>
+    <text x="364" y="206" class="ds">원장 초기화 → R1~R4 조사</text>
+    <circle cx="352" cy="244" r="4" fill="#0284c7"/>
+    <text x="364" y="249" class="it">설계 · 구현</text>
+    <text x="364" y="270" class="ds">설계 결정 → Writer 구현</text>
+    <circle cx="352" cy="308" r="4" fill="#0284c7"/>
+    <text x="364" y="313" class="it">검증 · 수정</text>
+    <text x="364" y="334" class="ds">평가 · 독립 검토 · 재평가</text>
+  </g>
+
+  <!-- 컬럼 3: 산출물 -->
+  <g>
+    <rect x="620" y="96" width="250" height="262" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <path d="M620,108 a12,12 0 0 1 12,-12 h226 a12,12 0 0 1 12,12 v36 h-250 z" fill="#059669"/>
+    <text x="640" y="127" class="head">③ 산출물</text>
+    <circle cx="642" cy="180" r="4" fill="#059669"/>
+    <text x="654" y="185" class="it mono">security-audit/</text>
+    <text x="654" y="206" class="ds">정본 스킬 패키지 (17개 파일)</text>
+    <circle cx="642" cy="244" r="4" fill="#059669"/>
+    <text x="654" y="249" class="it mono">.claude/skills/</text>
+    <text x="654" y="270" class="ds">Claude Code 설치 사본</text>
+    <circle cx="642" cy="308" r="4" fill="#059669"/>
+    <text x="654" y="313" class="it mono">build/</text>
+    <text x="654" y="334" class="ds">평가 · 검증 증거 기록</text>
+  </g>
+
+  <!-- 컬럼 4: 실행 -->
+  <g>
+    <rect x="910" y="96" width="250" height="262" rx="12" fill="#fffbeb" stroke="#fde68a"/>
+    <path d="M910,108 a12,12 0 0 1 12,-12 h226 a12,12 0 0 1 12,12 v36 h-250 z" fill="#d97706"/>
+    <text x="930" y="127" class="head">④ 실행</text>
+    <circle cx="932" cy="180" r="4" fill="#d97706"/>
+    <text x="944" y="185" class="it mono">/security-audit</text>
+    <text x="944" y="206" class="ds">Claude Code에서 호출</text>
+    <circle cx="932" cy="244" r="4" fill="#d97706"/>
+    <text x="944" y="249" class="it mono">$security-audit</text>
+    <text x="944" y="270" class="ds">Codex에서 호출</text>
+    <circle cx="932" cy="308" r="4" fill="#d97706"/>
+    <text x="944" y="313" class="it">감사 보고서</text>
+    <text x="944" y="334" class="ds">통제별 증거 · 릴리스 판정</text>
+  </g>
+
+  <!-- 화살표 -->
+  <line x1="294" y1="227" x2="324" y2="227" stroke="#9ca3af" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="584" y1="227" x2="614" y2="227" stroke="#9ca3af" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="874" y1="227" x2="904" y2="227" stroke="#9ca3af" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 피드백 루프 -->
+  <path d="M745,362 V398 H455 V366" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrLoop)"/>
+  <rect x="490" y="386" width="220" height="24" rx="12" fill="#ffffff"/>
+  <text x="600" y="403" text-anchor="middle" class="loop">결함 발견 → 최소 수정 → 재평가</text>
+</svg>

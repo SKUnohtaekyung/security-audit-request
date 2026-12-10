@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="t d">
+  <title id="t">제작 파이프라인 A부터 I까지</title>
+  <desc id="d">사전 확인부터 패키징까지 9단계와 단계별 담당 역할, 품질 게이트 G0부터 G6</desc>
+  <defs>
+    <style>
+      text { font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif; fill: #1f2937; }
+      .h1 { font-size: 22px; font-weight: 700; }
+      .sub { font-size: 14px; fill: #6b7280; }
+      .lt { font-size: 15px; font-weight: 800; fill: #ffffff; }
+      .st { font-size: 15px; font-weight: 700; }
+      .rl { font-size: 12px; font-weight: 700; }
+      .out { font-size: 12px; fill: #4b5563; }
+      .gate { font-size: 13px; fill: #334155; }
+      .gid { font-weight: 800; fill: #0f172a; }
+      .sec { font-size: 13px; font-weight: 700; fill: #6b7280; }
+      .lg { font-size: 13px; fill: #374151; }
+      .lgb { font-weight: 700; }
+      .loop { font-size: 13px; fill: #b45309; font-weight: 600; }
+    </style>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9ca3af"/>
+    </marker>
+    <marker id="arrLoop" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d97706"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="518" rx="16" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="40" y="48" class="h1">제작 파이프라인 (A → I)</text>
+  <text x="40" y="72" class="sub">02-ORCHESTRATION.md의 단계 DAG입니다. 각 단계는 다음 단계가 쓸 실제 산출물이 있어야 완료됩니다</text>
+
+  <!-- 단계 박스: x = 22 + i*130, w = 116 -->
+  <!-- A 메인 -->
+  <g>
+    <rect x="22" y="100" width="116" height="152" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <circle cx="80" cy="128" r="16" fill="#4f46e5"/><text x="80" y="133" text-anchor="middle" class="lt">A</text>
+    <text x="80" y="168" text-anchor="middle" class="st">사전 확인</text>
+    <text x="80" y="188" text-anchor="middle" class="rl" fill="#4f46e5" style="fill:#4f46e5">메인</text>
+    <line x1="34" y1="200" x2="126" y2="200" stroke="#c7d2fe"/>
+    <text x="80" y="220" text-anchor="middle" class="out">원장 초기화</text>
+    <text x="80" y="238" text-anchor="middle" class="out">원본 해시 대조</text>
+  </g>
+  <!-- B 조사 -->
+  <g>
+    <rect x="152" y="100" width="116" height="152" rx="10" fill="#f0f9ff" stroke="#bae6fd"/>
+    <circle cx="210" cy="128" r="16" fill="#0284c7"/><text x="210" y="133" text-anchor="middle" class="lt">B</text>
+    <text x="210" y="168" text-anchor="middle" class="st">조사</text>
+    <text x="210" y="188" text-anchor="middle" class="rl" style="fill:#0284c7">R1~R4</text>
+    <line x1="164" y1="200" x2="256" y2="200" stroke="#bae6fd"/>
+    <text x="210" y="220" text-anchor="middle" class="out">표준-요구사항</text>
+    <text x="210" y="238" text-anchor="middle" class="out">매핑</text>
+  </g>
+  <!-- C 메인 -->
+  <g>
+    <rect x="282" y="100" width="116" height="152" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <circle cx="340" cy="128" r="16" fill="#4f46e5"/><text x="340" y="133" text-anchor="middle" class="lt">C</text>
+    <text x="340" y="168" text-anchor="middle" class="st">설계 결정</text>
+    <text x="340" y="188" text-anchor="middle" class="rl" style="fill:#4f46e5">메인</text>
+    <line x1="294" y1="200" x2="386" y2="200" stroke="#c7d2fe"/>
+    <text x="340" y="220" text-anchor="middle" class="out">설계 · 경계</text>
+    <text x="340" y="238" text-anchor="middle" class="out">사전 기대값</text>
+  </g>
+  <!-- D Writer -->
+  <g>
+    <rect x="412" y="100" width="116" height="152" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <circle cx="470" cy="128" r="16" fill="#059669"/><text x="470" y="133" text-anchor="middle" class="lt">D</text>
+    <text x="470" y="168" text-anchor="middle" class="st">구현</text>
+    <text x="470" y="188" text-anchor="middle" class="rl" style="fill:#059669">Writer</text>
+    <line x1="424" y1="200" x2="516" y2="200" stroke="#a7f3d0"/>
+    <text x="470" y="220" text-anchor="middle" class="out">스킬 파일</text>
+    <text x="470" y="238" text-anchor="middle" class="out">검사 스크립트</text>
+  </g>
+  <!-- E Eval/Reviewer -->
+  <g>
+    <rect x="542" y="100" width="116" height="152" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+    <circle cx="600" cy="128" r="16" fill="#d97706"/><text x="600" y="133" text-anchor="middle" class="lt">E</text>
+    <text x="600" y="168" text-anchor="middle" class="st">검증</text>
+    <text x="600" y="188" text-anchor="middle" class="rl" style="fill:#b45309">Eval · Reviewer</text>
+    <line x1="554" y1="200" x2="646" y2="200" stroke="#fde68a"/>
+    <text x="600" y="220" text-anchor="middle" class="out">기계 검사</text>
+    <text x="600" y="238" text-anchor="middle" class="out">합성 평가 · 검토</text>
+  </g>
+  <!-- F 메인 -->
+  <g>
+    <rect x="672" y="100" width="116" height="152" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <circle cx="730" cy="128" r="16" fill="#4f46e5"/><text x="730" y="133" text-anchor="middle" class="lt">F</text>
+    <text x="730" y="168" text-anchor="middle" class="st">결함 판정</text>
+    <text x="730" y="188" text-anchor="middle" class="rl" style="fill:#4f46e5">메인</text>
+    <line x1="684" y1="200" x2="776" y2="200" stroke="#c7d2fe"/>
+    <text x="730" y="220" text-anchor="middle" class="out">결함 목록</text>
+    <text x="730" y="238" text-anchor="middle" class="out">수정 범위 확정</text>
+  </g>
+  <!-- G Writer -->
+  <g>
+    <rect x="802" y="100" width="116" height="152" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <circle cx="860" cy="128" r="16" fill="#059669"/><text x="860" y="133" text-anchor="middle" class="lt">G</text>
+    <text x="860" y="168" text-anchor="middle" class="st">최소 수정</text>
+    <text x="860" y="188" text-anchor="middle" class="rl" style="fill:#059669">Writer</text>
+    <line x1="814" y1="200" x2="906" y2="200" stroke="#a7f3d0"/>
+    <text x="860" y="220" text-anchor="middle" class="out">결함 범위만</text>
+    <text x="860" y="238" text-anchor="middle" class="out">수정 패치</text>
+  </g>
+  <!-- H Eval -->
+  <g>
+    <rect x="932" y="100" width="116" height="152" rx="10" fill="#fffbeb" stroke="#fde68a"/>
+    <circle cx="990" cy="128" r="16" fill="#d97706"/><text x="990" y="133" text-anchor="middle" class="lt">H</text>
+    <text x="990" y="168" text-anchor="middle" class="st">재평가</text>
+    <text x="990" y="188" text-anchor="middle" class="rl" style="fill:#b45309">Eval runner</text>
+    <line x1="944" y1="200" x2="1036" y2="200" stroke="#fde68a"/>
+    <text x="990" y="220" text-anchor="middle" class="out">회귀 테스트</text>
+    <text x="990" y="238" text-anchor="middle" class="out">전체 필수 게이트</text>
+  </g>
+  <!-- I 메인 -->
+  <g>
+    <rect x="1062" y="100" width="116" height="152" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+    <circle cx="1120" cy="128" r="16" fill="#4f46e5"/><text x="1120" y="133" text-anchor="middle" class="lt">I</text>
+    <text x="1120" y="168" text-anchor="middle" class="st">패키징</text>
+    <text x="1120" y="188" text-anchor="middle" class="rl" style="fill:#4f46e5">메인</text>
+    <line x1="1074" y1="200" x2="1166" y2="200" stroke="#c7d2fe"/>
+    <text x="1120" y="220" text-anchor="middle" class="out">해시 매니페스트</text>
+    <text x="1120" y="238" text-anchor="middle" class="out">설치 판정</text>
+  </g>
+
+  <!-- 단계 간 화살표 -->
+  <g stroke="#9ca3af" stroke-width="2" marker-end="url(#arr)">
+    <line x1="139" y1="176" x2="150" y2="176"/>
+    <line x1="269" y1="176" x2="280" y2="176"/>
+    <line x1="399" y1="176" x2="410" y2="176"/>
+    <line x1="529" y1="176" x2="540" y2="176"/>
+    <line x1="659" y1="176" x2="670" y2="176"/>
+    <line x1="789" y1="176" x2="800" y2="176"/>
+    <line x1="919" y1="176" x2="930" y2="176"/>
+    <line x1="1049" y1="176" x2="1060" y2="176"/>
+  </g>
+
+  <!-- 재평가 루프 H → F -->
+  <path d="M990,256 V286 H730 V260" fill="none" stroke="#d97706" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrLoop)"/>
+  <rect x="790" y="274" width="140" height="24" rx="12" fill="#ffffff"/>
+  <text x="860" y="291" text-anchor="middle" class="loop">실패 영역만 재평가</text>
+
+  <!-- 품질 게이트 -->
+  <text x="22" y="328" class="sec">품질 게이트 (build/STATE.md 기준)</text>
+  <g>
+    <rect x="22" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="80" y="365" text-anchor="middle" class="gate"><tspan class="gid">G0</tspan> 사전 확인</text>
+    <rect x="152" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="210" y="365" text-anchor="middle" class="gate"><tspan class="gid">G1</tspan> 매핑</text>
+    <rect x="282" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="340" y="365" text-anchor="middle" class="gate"><tspan class="gid">G2</tspan> 설계</text>
+    <rect x="412" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="470" y="365" text-anchor="middle" class="gate"><tspan class="gid">G3</tspan> 구현·규격</text>
+    <rect x="542" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="600" y="365" text-anchor="middle" class="gate"><tspan class="gid">G4</tspan> 호출·합성</text>
+    <rect x="672" y="340" width="376" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="860" y="365" text-anchor="middle" class="gate"><tspan class="gid">G5</tspan> 독립 검토 · 회귀</text>
+    <rect x="1062" y="340" width="116" height="40" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+    <text x="1120" y="365" text-anchor="middle" class="gate"><tspan class="gid">G6</tspan> 패키징</text>
+  </g>
+
+  <!-- 역할 범례 -->
+  <line x1="22" y1="408" x2="1178" y2="408" stroke="#e5e7eb"/>
+  <text x="22" y="436" class="sec">역할과 권한</text>
+  <g>
+    <rect x="22" y="452" width="14" height="14" rx="3" fill="#4f46e5"/>
+    <text x="44" y="464" class="lg"><tspan class="lgb">메인</tspan> · 설계 · 판정 · 최종 보고</text>
+    <rect x="312" y="452" width="14" height="14" rx="3" fill="#0284c7"/>
+    <text x="334" y="464" class="lg"><tspan class="lgb">조사 R1~R4</tspan> · 읽기 전용, 최대 2개 동시</text>
+    <rect x="632" y="452" width="14" height="14" rx="3" fill="#059669"/>
+    <text x="654" y="464" class="lg"><tspan class="lgb">Writer</tspan> · 제품 파일은 한 번에 한 명만 쓰기</text>
+    <rect x="22" y="480" width="14" height="14" rx="3" fill="#d97706"/>
+    <text x="44" y="492" class="lg"><tspan class="lgb">Eval runner · Independent reviewer</tspan> · 제품은 읽기 전용, 평가 산출물만 쓰기</text>
+  </g>
+</svg>
