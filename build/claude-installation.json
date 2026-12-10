@@ -1,0 +1,9 @@
+{
+  "relative_path": ".claude/skills/security-audit",
+  "scope": "project",
+  "package_version": "1.1.0",
+  "verified_files": 17,
+  "local_skill_name_conflicts_found": 0,
+  "state": "installed",
+  "entry": "/security-audit"
+}

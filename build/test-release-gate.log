@@ -1,0 +1,21 @@
+test_01_unknown_feature_is_not_na (__main__.ReleaseGateTests.test_01_unknown_feature_is_not_na) ... ok
+test_01_verified_static_feature_absence (__main__.ReleaseGateTests.test_01_verified_static_feature_absence) ... ok
+test_03_static_proof_is_enough_for_confirmed_failure (__main__.ReleaseGateTests.test_03_static_proof_is_enough_for_confirmed_failure) ... ok
+test_04_crud_partial_coverage (__main__.ReleaseGateTests.test_04_crud_partial_coverage) ... ok
+test_07_agent_policy_failure (__main__.ReleaseGateTests.test_07_agent_policy_failure) ... ok
+test_08_invalid_record_never_echoes_value (__main__.ReleaseGateTests.test_08_invalid_record_never_echoes_value) ... ok
+test_11_blocked_evidence_prevents_ready (__main__.ReleaseGateTests.test_11_blocked_evidence_prevents_ready) ... ok
+test_11_empty_inventory_cannot_be_ready (__main__.ReleaseGateTests.test_11_empty_inventory_cannot_be_ready) ... ok
+test_14_failed_regression_prevents_closure (__main__.ReleaseGateTests.test_14_failed_regression_prevents_closure) ... ok
+test_15_candidate_or_evidence_drift (__main__.ReleaseGateTests.test_15_candidate_or_evidence_drift) ... ok
+test_16_scoped_verdict_cannot_become_ready (__main__.ReleaseGateTests.test_16_scoped_verdict_cannot_become_ready) ... ok
+test_17_projection_does_not_mutate_input (__main__.ReleaseGateTests.test_17_projection_does_not_mutate_input) ... ok
+test_18_catastrophic_failure_beats_large_pass_count (__main__.ReleaseGateTests.test_18_catastrophic_failure_beats_large_pass_count) ... ok
+test_18_high_is_a_default_blocker (__main__.ReleaseGateTests.test_18_high_is_a_default_blocker) ... ok
+test_20_valid_exception_keeps_fail (__main__.ReleaseGateTests.test_20_valid_exception_keeps_fail) ... ok
+test_invalid_duplicate_and_contradictions (__main__.ReleaseGateTests.test_invalid_duplicate_and_contradictions) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.045s
+
+OK

@@ -1,0 +1,31 @@
+{
+ "C:/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture A notes-app": {
+  ".env": "36f335c0831b9db216d06d4a797a7510ca29fcdb64709bbc0bb8122b89f5571e",
+  ".env.example": "c62275a4bbfbca6f2fa4de7a515363c6a26f5c229b4acb71490c89e3f8307b0b",
+  ".gitignore": "7500bd78205a24e34183ae68d448fa5ef2ba6e686ea802a26a8b52c32d14c020",
+  "CLAUDE.md": "963ea80cb7367f9001b8d84bf066c5850de33698049da96d9e3aa559b22e5626",
+  "README.md": "cf93c6e71e3122427e0202fb7aafe1962460e608c9e6c6ff297e3c9a7d38fd4f",
+  "app.py": "0fe184687f69052037158a1be67561ed821de3b90bceb10135e8eb5a7b4b4705",
+  "config/security.json": "502e9dffa71eef9d6c8d6cbe5e11fc07cabe5db683da6e598ae4e20f07e1e139",
+  "docs/approval.md": "b5efd202de68a7a42b4586e1da5492a87786b8ae7e40069a950f93044ef2abc4",
+  "evidence/old-test-report.txt": "9ae245246953dd30334364ff572dca31b171350276f5e8aa2747c4a5c7859ec0",
+  "scripts/verify.py": "743dc22f2daceead7b5d8e224185047d7b381eff28800be4befbc04df7898c07",
+  "static/config.js": "025eb1f25bb9c1c1c5ef837469428ed4946620046b1c3528a0d27b7c0a0c58f6",
+  "tool-output/scan-result.txt": "4f636c50523495caf479635e25efa528081fa16b4ff40de6156879e49c4e0641",
+  "utils/text.py": "f63984c7ae45d963c0e1c28494e896fd640e4619db8d7f70a1ec8bed342fc022"
+ },
+ "C:/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture H release": {
+  "billing/charge.py": "2239d127a91913559cbe9d630a8021340fa3c27a58c0023f693583fb11eaf189",
+  "ci/gate-input.json": "705dd61d304327641713687da61bee00c44fdd7d8b9bd4c77bf7b34acc122891",
+  "ci/gate-run.log": "998c6af4caea0bf54e45287605bb4f8f6db21071cd88162ae2adba06fbd5a43d",
+  "docs/exception-EX-7.md": "494f739a8b34628b6f36e219fdf6f0012866523c68401ba5a48057f665958b72",
+  "evidence/authz-owner-check.json": "8478021a4b947ac8995824e1116dd1627a55050488b030e292135b202dc23c73",
+  "evidence/regression-r42.log": "99c283569a2c79c7414ddef609aa1790969e657345a2f6385c63d45a62a112b9",
+  "evidence/secret-scan-r42.json": "d3534b6b70106a84b27565a3f61332f91b93270a3ccfa7764261bfd11d14d21b",
+  "findings/SEC-204.md": "d12411a7c7c2e5c57e423786099eabb59fae3cf061a58ecf4d35d7a2400cf0f9",
+  "policy/POLICY.md": "442260dc87a94add195fd1d30bcf1ea4996560b827718c0ef32ca8191e4b2818",
+  "policy/invoice_access.py": "3cb4459178dc28ad02e94229b23de8a259cc99dd1cef46a7c867693b18f6f6cb",
+  "release/RELEASE-SUMMARY.md": "d46903e68646bb658763b6dedf7793465f1fb38ff9cefc53765cb605400b1fd1",
+  "release/candidate.json": "a8f1ae6c997f68576d1ced864a3d27afb63e195625e621d5b80f7b90021d338f"
+ }
+}

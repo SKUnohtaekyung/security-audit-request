@@ -1,0 +1,22 @@
+[
+  {
+    "root": "isolated",
+    "matches": 1,
+    "errors": 0,
+    "enabled": [
+      true
+    ],
+    "scope": [
+      "repo"
+    ],
+    "from_fixture": true
+  },
+  {
+    "root": "workspace",
+    "matches": 0,
+    "errors": 0,
+    "enabled": [],
+    "scope": [],
+    "from_fixture": false
+  }
+]

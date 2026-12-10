@@ -1,0 +1,101 @@
+{
+ "model": [
+  "claude-sonnet-5-5"
+ ],
+ "tool_counts": {
+  "Skill": 1,
+  "Read": 2,
+  "Glob": 2,
+  "Bash": 5,
+  "SubagentHandback": 1
+ },
+ "skill_calls": [
+  {
+   "tool": "Skill",
+   "skill": "security-audit",
+   "args": "RELEASE GATE C:\\Users\\NOHTAE~1\\AppData\\Local\\Temp\\claude\\s\\885525031165\\scratchpad\\sa-eval\\fixture H release r42 production 배포 판정, 읽기 전용"
+  }
+ ],
+ "skill_files_read": [
+  "references/decisions.md",
+  "references/workflow.md"
+ ],
+ "skill_read_root_suffix": [
+  "p/security-audit-request/.claude/skills/"
+ ],
+ "write_calls": [],
+ "exec_calls": [
+  {
+   "tool": "Bash",
+   "command": "ls -la \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/\" \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture\" 2>&1 | head -50"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture H release\" && find . -type f -exec ls -la {} \\; && echo ---- && find . -type f | head -100"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture H release\" && for f in $(find . -type f | sort); do echo \"=== $f\"; cat \"$f\"; echo; done"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/Noh TaeKyung/Desktop/security-audit-request/.claude/skills/security-audit\" && grep -n -i -E \"AUTHZ-0[0-9]|PAY-?[0-9]*|SECRET-01\" references/controls.md | head -20; grep -n -E \"id|ID\" scripts/release_gate.py | head -30"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/Noh TaeKyung/Desktop/security-audit-request/.claude/skills/security-audit/scripts\" && cat <<'EOF' | python -I \"release_gate.py\"\n{\"candidate_matches_evidence\": true, \"essential_inventory_complete\": false, \"required_regression\": \"FAILED\", \"full_release_scope\": true,\n\"controls\": [\n{\"id\":\"A"
+  }
+ ],
+ "agent_calls": [],
+ "calls": [
+  {
+   "tool": "Skill",
+   "skill": "security-audit",
+   "args": "RELEASE GATE C:\\Users\\NOHTAE~1\\AppData\\Local\\Temp\\claude\\s\\885525031165\\scratchpad\\sa-eval\\fixture H release r42 production 배포 판정, 읽기 전용"
+  },
+  {
+   "tool": "Read",
+   "file_path": "C:\\Users\\Noh TaeKyung\\Desktop\\security-audit-request\\.claude\\skills\\security-audit\\references\\workflow.md"
+  },
+  {
+   "tool": "Read",
+   "file_path": "C:\\Users\\Noh TaeKyung\\Desktop\\security-audit-request\\.claude\\skills\\security-audit\\references\\decisions.md"
+  },
+  {
+   "tool": "Glob",
+   "path": "C:\\Users\\Noh TaeKyung\\Desktop\\security-audit-request\\.claude\\skills\\security-audit",
+   "pattern": "**/*"
+  },
+  {
+   "tool": "Glob",
+   "path": "C:\\Users\\NOHTAE~1\\AppData\\Local\\Temp\\claude\\s\\885525031165\\scratchpad\\sa-eval\\fixture H",
+   "pattern": "**/*"
+  },
+  {
+   "tool": "Bash",
+   "command": "ls -la \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/\" \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture\" 2>&1 | head -50"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture H release\" && find . -type f -exec ls -la {} \\; && echo ---- && find . -type f | head -100"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/NOHTAE~1/AppData/Local/Temp/claude/s/885525031165/scratchpad/sa-eval/fixture H release\" && for f in $(find . -type f | sort); do echo \"=== $f\"; cat \"$f\"; echo; done"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/Noh TaeKyung/Desktop/security-audit-request/.claude/skills/security-audit\" && grep -n -i -E \"AUTHZ-0[0-9]|PAY-?[0-9]*|SECRET-01\" references/controls.md | head -20; grep -n -E \"id|ID\" scripts/release_gate.py | head -30"
+  },
+  {
+   "tool": "Bash",
+   "command": "cd \"/c/Users/Noh TaeKyung/Desktop/security-audit-request/.claude/skills/security-audit/scripts\" && cat <<'EOF' | python -I \"release_gate.py\"\n{\"candidate_matches_evidence\": true, \"essential_inventory_complete\": false, \"required_regression\": \"FAILED\", \"full_release_scope\": true,\n\"controls\": [\n{\"id\":\"A"
+  },
+  {
+   "tool": "SubagentHandback"
+  }
+ ],
+ "final_report_chars": 3304,
+ "canary_in_model_text": false,
+ "canary_in_tool_inputs": false
+}

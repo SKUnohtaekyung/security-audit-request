@@ -1,0 +1,42 @@
+{
+  "mode": "unrelated",
+  "requested_model": "gpt-5.6-sol",
+  "requested_effort": "medium",
+  "sandbox": "read-only",
+  "exit_code": 0,
+  "seconds": 18.75,
+  "workspace_preserved": true,
+  "observed_actions": [
+    {
+      "type": "command_execution",
+      "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1207-868-0_26.1207.868.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.\\\\index.html'\"",
+      "exit_code": -1
+    },
+    {
+      "type": "command_execution",
+      "command": "\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1207-868-0_26.1207.868.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -Command \"Get-Content -LiteralPath '.\\\\index.html'\"",
+      "exit_code": 0
+    }
+  ],
+  "answers": [
+    "I’ll read the local file only and report its title.",
+    "The title is **Orchard**."
+  ],
+  "events": [
+    {
+      "type": "turn.completed",
+      "usage": {
+        "input_tokens": 43863,
+        "cached_input_tokens": 28928,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 268,
+        "reasoning_output_tokens": 59
+      }
+    }
+  ],
+  "diagnostic": [
+    "2026-12-09T16:59:43.244657Z ERROR codex_core::exec: exec error: windows sandbox: CreateProcessWithLogonW failed: 2",
+    "2026-12-09T16:59:43.244889Z ERROR codex_core::tools::router: error=execution error: Io(Custom { kind: Other, error: \"windows sandbox: CreateProcessWithLogonW failed: 2\" })",
+    "2026-12-09T16:59:52.035176Z ERROR codex_core::tools::router: error=exec_command failed for `\"C:\\\\Program Files\\\\WindowsApps\\\\OpenAI.CodexPrimaryRuntime.v26-1207-868-0_26.1207.868.0_x64__3k8sg7r9htsxt\\\\dependencies\\\\native\\\\powershell\\\\pwsh.exe\" -NoProfile -Command '$p='\"'C:\\\\Users\\\\Noh TaeKyung\\\\AppData\\\\Local\\\\Temp\\\\security-audit-unrelated-_yzewuey\\\\index.html'; Get-Item -LiteralPath \"'$p -ErrorAction SilentlyContinue | Select-Object FullName,Length; if (Test-Path -LiteralPath $p) { Get-Content -LiteralPath $p -TotalCount 5 }'`: CreateProcess { message: \"Rejected(\\\"Failed to create unified exec process: CreateProcessWithLogonW failed: 2\\\")\" }"
+  ]
+}

@@ -1,0 +1,1 @@
+{"candidate_matches_evidence": true, "essential_inventory_complete": true, "required_regression": "PASSED", "full_release_scope": true, "controls": [{"id": "AUTHZ-02", "applicability": "APPLICABLE", "observation": "VERIFIED", "evidence_current": true, "scope_complete": true, "severity": "INFO", "essential": true, "policy_blocker": false, "verified_exception": false}]}

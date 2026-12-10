@@ -1,0 +1,29 @@
+{
+  "host_control": {
+    "exit_code": 0,
+    "checks": {
+      "started": true,
+      "read": true,
+      "write_inside": true,
+      "write_sibling": true,
+      "child_write": true,
+      "loopback": true
+    },
+    "files_created": [
+      true,
+      true,
+      true
+    ]
+  },
+  "native_read_only": {
+    "exit_code": 1,
+    "checks": null,
+    "error": "CreateProcessWithLogonW failed: 2",
+    "files_created": [
+      false,
+      false,
+      false
+    ]
+  },
+  "network_scope": "127.0.0.1 only; network egress untested"
+}

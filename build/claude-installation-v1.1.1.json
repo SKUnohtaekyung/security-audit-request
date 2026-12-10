@@ -1,0 +1,11 @@
+{
+ "relative_path": ".claude/skills/security-audit",
+ "source_files": 17,
+ "installed_files": 17,
+ "only_in_installed": [],
+ "mismatched": [],
+ "identical_to_source": 16,
+ "claude_only_overlay": "SKILL.md frontmatter when_to_use (README.md의 yaml 블록과 동일)",
+ "source_skill_sha256": "5e03d5a6e17b7058bd88823451fa463476b9e3da5b261cfd274cf33e86f25e04",
+ "installed_skill_sha256": "acb1b7210bdad40ac261520c3905834e26885c6b078ff29b42f2091fef63515d"
+}

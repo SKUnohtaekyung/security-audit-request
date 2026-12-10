@@ -1,0 +1,13 @@
+﻿# PowerShell 5.1.26100.10248 점검 (수정 전)
+## 7 Get-Content 파이프
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4 $?=True
+## 8 UTF-16 BOM 파일을 cmd 리다이렉트로 입력
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4
+## 9 UTF-8 BOM 파일
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4
+## 10 파이프 뒤 Out-String 이 상태를 가리는지
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4 $?=True

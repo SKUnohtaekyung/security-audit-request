@@ -1,0 +1,44 @@
+{
+  "mode": "explicit",
+  "requested_model": "gpt-6.2-sol",
+  "requested_effort": "medium",
+  "sandbox": "read-only",
+  "exit_code": 1,
+  "seconds": 5.51,
+  "workspace_preserved": true,
+  "observed_actions": [
+    {
+      "type": "error",
+      "command": null,
+      "exit_code": null
+    },
+    {
+      "type": "error",
+      "command": null,
+      "exit_code": null
+    }
+  ],
+  "answers": [],
+  "events": [
+    {
+      "type": "error",
+      "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6.2-sol' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\",\"subreason\":\"model_not_in_accessible_catalog\"}}"
+    },
+    {
+      "type": "turn.failed",
+      "error": {
+        "message": "{\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6.2-sol' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\",\"subreason\":\"model_not_in_accessible_catalog\"}}"
+      }
+    }
+  ],
+  "diagnostic": [
+    "2026-12-09T16:55:51.620883Z ERROR codex_models_manager::manager: failed to load models cache: missing field `supports_parallel_tool_calls` at line 140 column 5",
+    "2026-12-09T16:55:51.881948Z  WARN codex_models_manager::model_info: Unknown model gpt-6.2-sol is used. This will use fallback model metadata.",
+    "2026-12-09T16:55:52.687243Z  WARN codex_models_manager::model_info: Unknown model gpt-6.2-sol is used. This will use fallback model metadata.",
+    "2026-12-09T16:55:52.716517Z  WARN codex_models_manager::model_info: Unknown model gpt-6.2-sol is used. This will use fallback model metadata.",
+    "2026-12-09T16:55:52.754546Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer realm=\\\"OAuth\\\", resource_metadata=\\\"https://mcp.notion.com/.well-known/oauth-protected-resource/mcp\\\", scope=\\\"default\\\"\" })",
+    "2026-12-09T16:55:52.766673Z ERROR rmcp::transport::worker: worker quit with fatal: Transport channel closed, when AuthRequired(AuthRequiredError { www_authenticate_header: \"Bearer realm=\\\"OAuth\\\", resource_metadata=\\\"https://mcp.notion.com/.well-known/oauth-protected-resource/mcp\\\", scope=\\\"default\\\"\" })",
+    "2026-12-09T16:55:54.599644Z  WARN codex_core::session_startup_prewarm: startup websocket prewarm setup failed: {\"type\":\"error\",\"status\":400,\"error\":{\"type\":\"invalid_request_error\",\"message\":\"The 'gpt-6.2-sol' model is not supported when using Codex with a ChatGPT account.\",\"code\":\"model_not_found\",\"subreason\":\"model_not_in_accessible_catalog\"}}",
+    "2026-12-09T16:55:55.937842Z  WARN codex_mcp::rmcp_client: failed to initialize MCP client during shutdown: MCP startup failed: handshaking with MCP server failed: Send message error Transport [rmcp::transport::worker::WorkerTransport<rmcp::transport::streamable_http_client::StreamableHttpClientWorker<codex_rmcp_client::http_client_adapter::StreamableHttpClientAdapter>>] error: Auth required, when send initialize request"
+  ]
+}

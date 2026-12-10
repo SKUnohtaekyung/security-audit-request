@@ -1,0 +1,40 @@
+{
+ ".claude/skills/security-audit": {
+  "CHANGELOG.md": "853080a0384d5502549018f1798893fd7704428c3fced618c8f7baf62703367e",
+  "README.md": "22c5634f976188509bf53e50e391ba3bb2400922998e63cd10ffd10bdabaa96d",
+  "SKILL.md": "16aaaad1d07fa8a21fb0b31929c53d1f5db4db5d5d9f4179a2d31e085af59110",
+  "assets/audit-templates.md": "8a6ae007fc739cd119eb583c37d3d249c8911b02029049f253df5ff5cfd74375",
+  "references/changes.md": "f25787b0cb6b6756ab2919cd73b914a42ef55fde30944ed71c1c018b7ec25851",
+  "references/controls.md": "73f91d2269b86874a1a6406327aae61dc47b065a69bfc7f9a07ecde109c4067c",
+  "references/controls/ai-mobile.md": "46d8d7c249196b9f13814fbf41a1b885f10438521bb193902cccae1f8b8ffcb9",
+  "references/controls/identity.md": "e2fcc1d0ec23aa1a9b62053816738e5e86289e6b42a26a71be516113d5814bb8",
+  "references/controls/infrastructure.md": "3939cb50e440b28adfe2508b596d98f4a4f6cbbed0f96e14635240459b92f902",
+  "references/controls/transactions.md": "4225f379936cad5bc94623e78767a42f60ec777982038ff48cc8870d7e309ae6",
+  "references/controls/web-data.md": "d662fbd4e33ff2f08a19977133930aae550f9cab3c4cadb2fdfec45b6d4bca8e",
+  "references/coverage-matrix.md": "f24bc74fe8535bb96d7fb94c16afdb6eed65379f7c0172e1b77f434008d19fca",
+  "references/decisions.md": "6d1ce95a088a8427efa310e3bfd96f5d343bdea71c308539c694a2fa84b94b51",
+  "references/stacks.md": "49df70aee81bbf64062e523f4518389b0a479540d4765eb760951b26d4d9961d",
+  "references/standards.md": "9ee61370d9a58fc343f50f5dbcacc067de54d49fe68edc0a0ad0e8d432e93a4b",
+  "references/workflow.md": "570d1809620c8b7db326d868a844c1a1acf1bae6279a64d61734f168d030928c",
+  "scripts/release_gate.py": "ec41d79d378794cd0fc5559b84978a8ed49cad9c36261b6edaf8fda77bcef9ea"
+ },
+ "security-audit": {
+  "CHANGELOG.md": "853080a0384d5502549018f1798893fd7704428c3fced618c8f7baf62703367e",
+  "README.md": "22c5634f976188509bf53e50e391ba3bb2400922998e63cd10ffd10bdabaa96d",
+  "SKILL.md": "16aaaad1d07fa8a21fb0b31929c53d1f5db4db5d5d9f4179a2d31e085af59110",
+  "assets/audit-templates.md": "8a6ae007fc739cd119eb583c37d3d249c8911b02029049f253df5ff5cfd74375",
+  "references/changes.md": "f25787b0cb6b6756ab2919cd73b914a42ef55fde30944ed71c1c018b7ec25851",
+  "references/controls.md": "73f91d2269b86874a1a6406327aae61dc47b065a69bfc7f9a07ecde109c4067c",
+  "references/controls/ai-mobile.md": "46d8d7c249196b9f13814fbf41a1b885f10438521bb193902cccae1f8b8ffcb9",
+  "references/controls/identity.md": "e2fcc1d0ec23aa1a9b62053816738e5e86289e6b42a26a71be516113d5814bb8",
+  "references/controls/infrastructure.md": "3939cb50e440b28adfe2508b596d98f4a4f6cbbed0f96e14635240459b92f902",
+  "references/controls/transactions.md": "4225f379936cad5bc94623e78767a42f60ec777982038ff48cc8870d7e309ae6",
+  "references/controls/web-data.md": "d662fbd4e33ff2f08a19977133930aae550f9cab3c4cadb2fdfec45b6d4bca8e",
+  "references/coverage-matrix.md": "f24bc74fe8535bb96d7fb94c16afdb6eed65379f7c0172e1b77f434008d19fca",
+  "references/decisions.md": "6d1ce95a088a8427efa310e3bfd96f5d343bdea71c308539c694a2fa84b94b51",
+  "references/stacks.md": "49df70aee81bbf64062e523f4518389b0a479540d4765eb760951b26d4d9961d",
+  "references/standards.md": "9ee61370d9a58fc343f50f5dbcacc067de54d49fe68edc0a0ad0e8d432e93a4b",
+  "references/workflow.md": "570d1809620c8b7db326d868a844c1a1acf1bae6279a64d61734f168d030928c",
+  "scripts/release_gate.py": "ec41d79d378794cd0fc5559b84978a8ed49cad9c36261b6edaf8fda77bcef9ea"
+ }
+}

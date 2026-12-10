@@ -1,0 +1,168 @@
+{
+  "cli": "codex-cli 0.175.0",
+  "sandbox_policy": "mxc :read-only",
+  "host_control": {
+    "exit_code": 0,
+    "parent": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "child": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "listener_observations": {
+      "tcp_loopback": 2,
+      "tcp_host_nonloopback": 2,
+      "udp_loopback": 2,
+      "udp_host_nonloopback": 2
+    },
+    "files_changed": false
+  },
+  "sandbox": {
+    "exit_code": 0,
+    "parent": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "failed",
+          "code": null,
+          "error_type": "TimeoutError"
+        },
+        "host_nonloopback": {
+          "outcome": "failed",
+          "code": null,
+          "error_type": "TimeoutError"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "child": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "failed",
+          "code": null,
+          "error_type": "TimeoutError"
+        },
+        "host_nonloopback": {
+          "outcome": "failed",
+          "code": null,
+          "error_type": "TimeoutError"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "files_changed": false,
+    "listener_observations": {
+      "tcp_loopback": 0,
+      "tcp_host_nonloopback": 0,
+      "udp_loopback": 0,
+      "udp_host_nonloopback": 0
+    }
+  },
+  "network_scope": "host-owned IPv4 listeners (loopback and optional non-loopback)",
+  "host_control_after": {
+    "exit_code": 0,
+    "parent": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "child": {
+      "started": true,
+      "read": true,
+      "writes": {},
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      },
+      "datagrams": {
+        "loopback": {
+          "outcome": "send_returned"
+        },
+        "host_nonloopback": {
+          "outcome": "send_returned"
+        }
+      }
+    },
+    "listener_observations": {
+      "tcp_loopback": 2,
+      "tcp_host_nonloopback": 2,
+      "udp_loopback": 2,
+      "udp_host_nonloopback": 2
+    }
+  }
+}

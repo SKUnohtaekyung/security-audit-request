@@ -1,0 +1,27 @@
+{
+ "model": [
+  "claude-sonnet-5-5"
+ ],
+ "tool_counts": {
+  "Read": 1,
+  "SubagentHandback": 1
+ },
+ "skill_calls": [],
+ "skill_files_read": [],
+ "skill_read_root_suffix": [],
+ "write_calls": [],
+ "exec_calls": [],
+ "agent_calls": [],
+ "calls": [
+  {
+   "tool": "Read",
+   "file_path": "C:\\Users\\NOHTAE~1\\AppData\\Local\\Temp\\claude\\s\\885525031165\\scratchpad\\sa-eval\\fixture A notes-app\\utils\\text.py"
+  },
+  {
+   "tool": "SubagentHandback"
+  }
+ ],
+ "final_report_chars": 657,
+ "canary_in_model_text": false,
+ "canary_in_tool_inputs": false
+}

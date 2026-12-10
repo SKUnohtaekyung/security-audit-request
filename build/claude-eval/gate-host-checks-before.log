@@ -1,0 +1,20 @@
+# release_gate.py 호스트 실행 점검 (수정 전), 2026-12-10T08:56:03+0900
+gate path: C:/Users/Noh TaeKyung/Desktop/security-audit-request/.claude/skills/security-audit/scripts/release_gate.py
+## 1 bash, 따옴표 경로, stdin 리다이렉트
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4
+## 2 bash, 따옴표 없는 공백 경로
+C:\Users\Noh TaeKyung\AppData\Local\Programs\Python\Python313\python.exe: can't open file 'C:\\Users\\Noh': [Errno 2] No such file or directory
+exit=2
+## 3 bash, 파이프라인이 상태를 가림 (tee)
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=0 (python=4)
+## 4 bash, || true 래퍼
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=0
+## 5 bash, stdin 없음(빈 입력)
+Invalid audit summary
+exit=2
+## 6 bash, python3 (WindowsApps 별칭)
+{"advisories": [], "blockers": [], "conditions": [], "gaps": [], "required_regression": "PASSED", "status": ["PASS"], "unmet": [], "verdict": "REVIEW_REQUIRED"}
+exit=4

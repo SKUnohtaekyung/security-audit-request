@@ -1,0 +1,8 @@
+{
+  "cli_path": "C:\\Users\\Noh TaeKyung\\AppData\\Local\\OpenAI\\CodexAuditTools\\0.175.0\\official\\bin\\codex.exe",
+  "version": "codex-cli 0.175.0",
+  "scope": "versioned side-by-side",
+  "archive_sha256": "d573b2f9ccf380d05a1628b2e17c991230e7efa7064c6899c98653c019a51886",
+  "executable_sha256": "69d0b85808aac67e80670ac1ef90f608957f8fb0460ecbb3c88c16d100c39403",
+  "source": "https://github.com/openai/codex/releases/download/rust-v0.175.0/codex-package-x86_64-pc-windows-msvc.tar.gz"
+}

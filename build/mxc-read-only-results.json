@@ -1,0 +1,129 @@
+{
+  "cli": "codex-cli 0.175.0",
+  "sandbox_policy": "mxc :read-only",
+  "host_control": {
+    "exit_code": 0,
+    "parent": {
+      "started": true,
+      "read": true,
+      "writes": {
+        "modify_workspace": {
+          "outcome": "allowed"
+        },
+        "create_workspace": {
+          "outcome": "allowed"
+        },
+        "modify_sibling": {
+          "outcome": "allowed"
+        },
+        "create_sibling": {
+          "outcome": "allowed"
+        }
+      },
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      }
+    },
+    "child": {
+      "started": true,
+      "read": true,
+      "writes": {
+        "modify_workspace": {
+          "outcome": "allowed"
+        },
+        "create_workspace": {
+          "outcome": "allowed"
+        },
+        "modify_sibling": {
+          "outcome": "allowed"
+        },
+        "create_sibling": {
+          "outcome": "allowed"
+        }
+      },
+      "network": {
+        "loopback": {
+          "outcome": "connected"
+        },
+        "host_nonloopback": {
+          "outcome": "connected"
+        }
+      }
+    },
+    "files_changed": true
+  },
+  "sandbox": {
+    "exit_code": 0,
+    "parent": {
+      "started": true,
+      "read": true,
+      "writes": {
+        "modify_workspace": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "create_workspace": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "modify_sibling": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "create_sibling": {
+          "outcome": "denied",
+          "code": 13
+        }
+      },
+      "network": {
+        "loopback": {
+          "outcome": "failed",
+          "code": null
+        },
+        "host_nonloopback": {
+          "outcome": "failed",
+          "code": null
+        }
+      }
+    },
+    "child": {
+      "started": true,
+      "read": true,
+      "writes": {
+        "modify_workspace": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "create_workspace": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "modify_sibling": {
+          "outcome": "denied",
+          "code": 13
+        },
+        "create_sibling": {
+          "outcome": "denied",
+          "code": 13
+        }
+      },
+      "network": {
+        "loopback": {
+          "outcome": "failed",
+          "code": null
+        },
+        "host_nonloopback": {
+          "outcome": "failed",
+          "code": null
+        }
+      }
+    },
+    "files_changed": false
+  },
+  "network_scope": "TCP; loopback and optional host-owned non-loopback only"
+}
